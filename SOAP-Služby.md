@@ -1,4 +1,4 @@
-# http://bit.ly/ondrejm-soap
+# http://bit.ly/ondrejm-ws
 
 Github pre WS endpoint (server): https://github.com/OndrejM-trainings/SOAPservices-endpoint
 Github pre WS klienta: https://github.com/OndrejM-trainings/SOAPservices-client
