@@ -21,4 +21,6 @@ Github pre WS endpoint (server): https://github.com/OndrejM-trainings/SOAPservic
 
 Github pre WS klienta: https://github.com/OndrejM-trainings/SOAPservices-client
 
+JAXWS maven plugin: https://jax-ws-commons.java.net/jaxws-maven-plugin/wsimport-mojo.html
+
 ### Cvičenia
