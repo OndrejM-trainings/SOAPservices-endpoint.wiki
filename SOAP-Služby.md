@@ -1,6 +1,8 @@
 # http://bit.ly/ondrejm-ws
 
-## Ennpoint
+Prezentácia: [Intro k SOAP službám](../01 SOAP.odp)
+
+## Endpoint
 Github pre WS endpoint (server): https://github.com/OndrejM-trainings/SOAPservices-endpoint
 
 ### Cvičenia
