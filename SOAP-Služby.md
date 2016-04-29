@@ -42,3 +42,10 @@ JAXWS maven plugin: https://jax-ws-commons.java.net/jaxws-maven-plugin/wsimport-
 1. Zapnúť logovanie na serveri a preskúmať SOAP requesty a response
   - porovnať, ako sú mapované Java objekty a metódy
   - upraviť mapovanie tak, aby boli XML správy rozumnejšie
+
+### XML Dump
+
+#### Na strane servera
+
+System property: `com.sun.xml.ws.transport.http.HttpAdapter.dump=true`
+
