@@ -47,5 +47,12 @@ JAXWS maven plugin: https://jax-ws-commons.java.net/jaxws-maven-plugin/wsimport-
 
 #### Na strane servera
 
+##### GlassFish (Metro)
+
 System property: `com.sun.xml.ws.transport.http.HttpAdapter.dump=true`
 
+##### WildFly (Apache CXF)
+
+System property: `org.apache.cxf.logging.enabled=true`
+
+(https://docs.jboss.org/author/display/WFLY8/Advanced+User+Guide)
